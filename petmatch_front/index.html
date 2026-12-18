@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Projeto</title>
+</head>
+
+<body>
+     <!-- Cabeçalho de informações do sistema -->
+    <header>
+        <div class="title">
+            <h1>PetMatch</h1>
+        </div>
+        <div class="banner">
+            <img src="./img/image.png"
+                alt="y">
+        </div>
+    </header>
+
+    <main class="layout">
+        <section class="matches" id="pets">
+            <h2>Pets Cadastrados</h2>
+            <ol id="petList"></ol>
+        </section>
+
+        <section class="newItem">
+            <h2>Meu Perfil</h2>
+            <input type="text" id="newInput" placeholder="Nome:">
+            <input type="text" id="newEmail" placeholder="Email:">
+            <input type="text" id="newPlace" placeholder="Tipo de Moradia:">
+            <input type="text" id="newActivity" placeholder="Nivel de Atividade:">
+            <input type="text" id="newKids" placeholder="Tem Crianças:">
+            <input type="text" id="newPet" placeholder="Tem Pets:">
+            <div class="actions">
+                <button id="createProfile" class="addBtn" type="button">Criar Perfil</button>
+                <button id="findProfile" class="addBtn" type="button">Buscar Perfil</button>
+            </div>
+        </section>
+
+        <section class="matches" id="matches">
+            <h2>Pets mais Compatíveis</h2>
+            <ol id="matchList"></ol>
+        </section>
+    </main>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
+
+

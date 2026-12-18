@@ -1,0 +1,141 @@
+body,
+ul,
+li {
+    font-family: tahoma;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(225, 222, 199);
+}
+
+header {
+    background-color: rgb(225, 222, 199);
+    text-align: center;
+    position: relative;
+    width: 100%;
+}
+
+.title {
+    color: white;
+    width: 100%;
+    background-color: rgb(35, 32, 24);
+    display: inline-block;
+    padding: 2px 0px;
+    position: sticky;
+    top: 0px;
+}
+
+/* Banner em toda a largura da página */
+.banner {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    background-color: rgb(225, 222, 199);
+    border-radius: 0;
+}
+
+.banner img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 400px) minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+    padding: 24px 20px 40px;
+    box-sizing: border-box;
+}
+
+.layout h2 {
+    color: rgb(35, 32, 24);
+    margin: 0 0 16px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.newItem {
+    background-color: rgb(225, 222, 199);
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.newItem input {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    border: 1px solid rgb(35, 32, 24);
+    padding: 10px;
+    font-size: 16px;
+}
+
+.newItem .actions {
+    display: flex;
+    gap: 12px;
+}
+
+.newItem .actions .addBtn {
+    flex: 1;
+    width: auto;
+    box-sizing: border-box;
+}
+
+.addBtn {
+    padding: 9px 10px;
+    background-color: rgb(35, 32, 24);
+    color: white;
+    text-align: center;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 2px;
+}
+
+.addBtn:hover {
+    background-color: #2ab53a;
+    color: white;
+}
+
+.matches {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    min-width: 0;
+}
+
+.matches ol {
+    margin: 0;
+    padding: 0;
+}
+
+.matches li {
+    background-color: white;
+    border: 1px solid rgb(35, 32, 24);
+    margin: 0 0 8px;
+    padding: 10px 12px;
+    list-style-position: inside;
+}
+
+.matches .score {
+    font-weight: bold;
+}
+
+@media (max-width: 900px) {
+    .banner {
+        height: 220px;
+    }
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+}

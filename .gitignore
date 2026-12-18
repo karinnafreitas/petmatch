@@ -1,0 +1,12 @@
+venv-api/
+.venv/
+env/
+
+__pycache__/
+*.py[cod]
+
+petmatch_api/log/
+*.log
+
+.env
+*.env
